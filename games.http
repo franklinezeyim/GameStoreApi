@@ -1,0 +1,33 @@
+GET http://localhost:5285/games
+
+###
+GET http://localhost:5285/games/3
+
+###
+POST http://localhost:5285/games
+Content-Type: application/json
+
+{
+    "name": "Test game",
+    "genreId": 1,
+    "price": 50.6,
+    "releaseDate": "1991-02-10"
+}
+
+###
+PUT http://localhost:5285/games/1
+Content-Type: application/json
+
+{
+    "name": "Pes 2024",
+    "genreId": 4,
+    "price": 99.6,
+    "releaseDate": "2024-02-10"
+}
+
+###
+DELETE http://localhost:5285/games/3
+
+
+###
+GET http://localhost:5285/genres
